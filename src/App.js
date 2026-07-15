@@ -3,6 +3,8 @@ import Profile from "./components/Profile";
 import Footer from "./components/Footer";
 import Button from "./components/Button";
 import './App.css';
+import './Practice/practice.js';
+
 
 function App() {
   return (
