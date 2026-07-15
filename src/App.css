@@ -1,0 +1,22 @@
+Header {
+  background-color: #979797;
+  color: Black;
+  text-align: center;
+  padding: 20px;
+}
+
+footer {
+  background-color: #979797;
+  color: Black;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer h2 {
+  margin-bottom: 10px;
+}
+
+footer p {
+  margin: 5px 0;
+}
