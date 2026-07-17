@@ -1,10 +1,10 @@
-function Profile(props) {
+function Profile({ name, age, qualification, hobbies }) {
     return (
         <div>
-            <h1>Name: {props.name}</h1>
-            <h3>Age: {props.age}</h3>
-            <h3>Qualification: {props.qualification}</h3>
-            <h3>Hobbies: {props.hobbies}</h3>
+            <h1>Name: {name}</h1>
+            <h3>Age: {age}</h3>
+            <h3>Qualification: {qualification}</h3>
+            <h3>Hobbies: {hobbies}</h3>
         </div>
     );
 }
