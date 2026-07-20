@@ -4,41 +4,49 @@ import Footer from "./components/Footer";
 import Button from "./components/Button";
 import './App.css';
 import './Practice/practice.js';
-
+import State from "./components/State.jsx";
+import ConditionalRendering from "./components/Conditional-Rendering.jsx";
+import Map from "./Practice/map.jsx";
+import Form from "./components/Form.jsx";
 
 function App() {
-  return (
-    <div>
-      <Header />
+    return (
+      <div>
+        <Header />
+        <State />
+        <ConditionalRendering  />
 
-      <h2>Hello Mubashir 👋</h2>
-      <p>I am learning ReactJS.</p>
-      <Button />
+        <h2>Hello Mubashir 👋</h2>
+        <p>I am learning ReactJS.</p>
 
-      <Profile 
-      name="Mubashir"
-      age={23}
-      qualification="BSCS"
-      hobbies="Playing Cricket"
-      />
+        <Button />
+        <Form />
+        
+        <Profile
+        name="Mubashir"
+        age={23}
+        qualification="BSCS"
+        hobbies="Playing Cricket"
+        />
 
-      <Profile 
-      name="Ali"
-      age={25}
-      qualification="BSSE"
-      hobbies="Playing Football"
-      />
+        <Profile
+        name="Ali"
+        age={25}
+        qualification="BSSE"
+        hobbies="Playing Football"
+        />
 
-      <Profile
-      name="Ahmed"
-      age={22}
-      qualification="BSIT"
-      hobbies="Playing Badminton"
-      />
+        <Profile
+        name="Ahmed"
+        age={22}
+        qualification="BSIT"
+        hobbies="Playing Badminton"
+        />
 
-      <Footer />
-    </div>
-  );
+        <Footer />
+        <Map />
+      </div>
+    );
 }
 
 export default App;
