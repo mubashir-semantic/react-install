@@ -8,10 +8,12 @@ import State from "./components/State.jsx";
 import ConditionalRendering from "./components/Conditional-Rendering.jsx";
 import Map from "./Practice/map.jsx";
 import Form from "./components/Form.jsx";
+import CLuseffect from "./components/CLuseffect.jsx";
 
 function App() {
     return (
       <div>
+        <CLuseffect />
         <Header />
         <State />
         <ConditionalRendering  />
